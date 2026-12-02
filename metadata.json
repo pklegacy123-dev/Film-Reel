@@ -1,0 +1,6 @@
+{
+  "name": "FILM REEL",
+  "description": "Mobile multi-track video editing app with trimming, split & merge, color grading, audio mixing, subtitles, and 720p/1080p/4K MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
